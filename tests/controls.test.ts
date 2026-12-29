@@ -10,7 +10,8 @@ import {
   createAdaptiveControlPresentation,
   disclosurePresentation
 } from "../packages/controls/src/index.ts";
-import type { MaterialOneContext } from "../packages/core/src/index.ts";
+import { createMaterialOneContext, type MaterialOneContext } from "../packages/core/src/index.ts";
+import { createAccessibilityPolicy } from "../packages/accessibility/src/index.ts";
 
 function context(
   layout: MaterialOneContext["layout"],
